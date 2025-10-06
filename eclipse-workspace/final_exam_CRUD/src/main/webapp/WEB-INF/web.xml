@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://java.sun.com/xml/ns/javaee" xsi:schemaLocation="http://java.sun.com/xml/ns/javaee http://java.sun.com/xml/ns/javaee/web-app_2_5.xsd" id="WebApp_ID" version="2.5">
+  <display-name>final_exam_CRUD</display-name>
+  <welcome-file-list>
+  	<welcome-file>login.jsp</welcome-file>
+  	<welcome-file>index.jsp</welcome-file>
+    <welcome-file>index.html</welcome-file>
+    <welcome-file>index.htm</welcome-file>
+    <welcome-file>default.html</welcome-file>
+    <welcome-file>default.jsp</welcome-file>
+    <welcome-file>default.htm</welcome-file>
+  </welcome-file-list>
+  <servlet>
+  	 <servlet-name>studentReg</servlet-name>
+  	 <servlet-class>controller.studentRegServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+  	<servlet-name>studentReg</servlet-name>
+  	<url-pattern>/studentRegServlet</url-pattern>
+  </servlet-mapping>
+  <servlet>
+  	<servlet-name>updateStudent</servlet-name>
+  	<servlet-class>controller.updateStudentServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+  	<servlet-name>updateStudent</servlet-name>
+  	<url-pattern>/updateStudentServlet</url-pattern>
+  </servlet-mapping>
+  <servlet>
+  	<servlet-name>deleteStudent</servlet-name>
+  	<servlet-class>controller.deleteStudentServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+  	<servlet-name>deleteStudent</servlet-name>
+  	<url-pattern>/deleteStudentServlet</url-pattern>
+  </servlet-mapping>
+  <servlet>
+  	<servlet-name>view student index</servlet-name>
+  	<servlet-class>controller.view_students_index</servlet-class>
+  </servlet>
+  <servlet-mapping>
+  	<servlet-name>view student index</servlet-name>
+  	<url-pattern>/view-students-index</url-pattern>
+  </servlet-mapping>
+  <servlet>
+  	<servlet-name>edit student actual</servlet-name>
+  	 <servlet-class>controller.updateStudentServletA</servlet-class>
+  </servlet>
+  <servlet-mapping>
+  	<servlet-name>edit student actual</servlet-name>
+  	<url-pattern>/updateStudentA</url-pattern>
+  </servlet-mapping>
+  <servlet>
+  	<servlet-name>sortStudentServlet</servlet-name>
+  	<servlet-class>controller.sortStudentServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+  	<servlet-name>sortStudentServlet</servlet-name>
+  	<url-pattern>/sortStudentServlet</url-pattern>
+  </servlet-mapping>
+  <servlet>
+  	<servlet-name>searchStudentServlet</servlet-name>
+  	<servlet-class>controller.searchStudentServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+  	<servlet-name>searchStudentServlet</servlet-name>
+  	<url-pattern>/searchStudent</url-pattern>
+  </servlet-mapping>
+</web-app>
